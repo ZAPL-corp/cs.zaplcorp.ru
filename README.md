@@ -3,7 +3,7 @@
 - Your Pull Requests
 - Not using GitHub WiKi
 - GitHub Project
-Amd other
+And other
 
 ## We check:
 - Your Issue about **PAGE**
